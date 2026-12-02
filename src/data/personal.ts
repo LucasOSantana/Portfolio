@@ -28,7 +28,7 @@ export const personalInfo: PersonalInfo = {
   initials: "LS",
   title: "Backend Software Engineer",
   location: "São Paulo, Brazil",
-  tagline: "Full-Stack Software Engineer specialized in backend - building high-performance APIs, scalable distributed architectures, and automated cloud workflows. Strong knowledge in Java (Spring Boot), PHP (Laravel), and Python.",
+  tagline: "Software Engineer specialized in building high-performance APIs, scalable distributed architectures, and automated cloud workflows.",
   yearsOfExperience: 4,
   introText: "From architecting asynchronous microservices that process complex corporate data to deploying containerized cloud applications, I bridge the gap between business requirements and technical execution.",
   skillsDescription: "I thrive in dynamic, collaborative environments where code quality, scalable system design, and continuous innovation matter.",

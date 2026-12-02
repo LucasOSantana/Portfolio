@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
 
 :root {
   --bg-primary: #fbfbfa;
@@ -18,7 +18,7 @@
   --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.06);
 
   --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
 
   font-family: var(--font-sans);
@@ -259,9 +259,10 @@ nav {
 }
 
 .experience-stat {
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.02em;
   font-size: 2rem;
-  font-style: italic;
   color: var(--accent-gold);
   margin-top: 0.5rem;
 }
@@ -768,9 +769,10 @@ footer {
 }
 
 .footer-since {
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: -0.02em;
   font-size: 1.35rem;
-  font-style: italic;
   color: var(--text-secondary);
 }
 
